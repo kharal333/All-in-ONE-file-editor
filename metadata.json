@@ -1,0 +1,6 @@
+{
+  "name": "Kaghaz & Craft",
+  "description": "100% client-side Universal File, PDF, Image, HEIC, AI Background Removal & Media Studio running locally inside your browser with zero server uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
